@@ -1,0 +1,19 @@
+.boil1 li:first-child {
+  color: red;
+}
+
+.boil2 li:last-child {
+  color: blue;
+}
+
+.boil3 li:nth-child(2) {
+  color: green;
+}
+
+.boil4 li:nth-child(-n+2) {
+  color: purple;
+}
+
+.boil5 li:nth-child(n+3) {
+  color: orange;
+}
